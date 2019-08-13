@@ -15,5 +15,5 @@ Toolchain built for RN app dev. 2 main parts:
 
 Can always set `start` script `npm start` with `expo start`.
 
-# Run
+# View App
 Starting project should open webpage with QR code (also in shell window). Scan with camera app on device to open it with Expo client. Any change is immediately reloaded.
