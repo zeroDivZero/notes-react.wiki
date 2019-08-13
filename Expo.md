@@ -1,8 +1,8 @@
 https://expo.io
 
 Toolchain built for RN app dev. 2 main parts:
-1. expo-cli: CLI tool for creating project, viewing log, opening on device, publishing, etc.
-2. Expo client: App on device to run project, supporting hot reload, no need for XCode or Android Studio.
+1. **expo-cli**: CLI tool for creating project, viewing log, opening on device, publishing, etc.
+2. **Expo** client: App on device to run project, supporting hot reload, no need for XCode or Android Studio.
 
 # Install
 `$ npm install expo-cli -g`
