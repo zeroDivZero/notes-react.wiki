@@ -5,9 +5,8 @@ Toolchain built for RN app dev. 2 main parts:
 2. **Expo** client: App on device to run project, supporting hot reload, no need for XCode or Android Studio.
 
 # Install
-`$ npm install expo-cli -g`
-
-Download Expo app.
+1. `$ npm install expo-cli -g`
+2. Download Expo app.
 
 # Create and Start
 1. `$ expo init my-new-project`
